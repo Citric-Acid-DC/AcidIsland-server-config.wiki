@@ -30,7 +30,8 @@
 
         ControlPanelObject  -->  AcidIsland_default.json  文件下(下面是我汉化好的,可以直接用)
             下面是全部完整的文件,可以直接把文件里面的覆盖掉
-`{
+
+{
   "uniqueId": "AcidIsland_default",
   "defaultPanel": true,
   "gameMode": "AcidIsland",
@@ -128,7 +129,7 @@
       "name": "挑战/成就/进度(Challenges)"
     }
   ]
-}`
+}
 
 
 
